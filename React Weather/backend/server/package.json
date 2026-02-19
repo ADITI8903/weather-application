@@ -1,0 +1,32 @@
+{
+  "name": "weather-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Backend for Weather Dashboard - Node.js + Express + MongoDB",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "weather",
+    "express",
+    "mongodb",
+    "nodejs",
+    "api"
+  ],
+  "author": "Adit",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.0",
+    "express": "^4.18.2",
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.2.1",
+    "node-cron": "^3.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
